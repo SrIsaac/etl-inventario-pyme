@@ -1,0 +1,9 @@
+ID_Producto,Nombre_Producto,Stock_Bodega,Ubicacion
+P001,Teclado Mecanico RGB,45,Pasillo A1
+P002,Mouse Inalambrico Pro,120,Pasillo A2
+P003,Monitor 24 Pulgadas,18,Pasillo B1
+P004,Audifonos Bluetooth,,Pasillo A3
+P005,Webcam Full HD,32,Pasillo B2
+P006,Silla Ergonomica,10,Pasillo C1
+P007,Base Refrigerante Laptop,55,Pasillo A2
+P008,Disco SSD 1TB,80,Pasillo B3
